@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NSP Max Speed Push</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+
+<!-- Navbar -->
+
+<header>
+
+<div class="logo">
+
+👑 NSP Max Speed Push
+
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#br">BR Push</a>
+
+<a href="#cs">CS Push</a>
+
+<a href="#slots">Slots</a>
+
+<a href="#payment">Payment</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+<button id="langBtn">
+हिन्दी
+</button>
+
+</header>
+
+<!-- Home -->
+
+<section id="home" class="hero">
+
+<h1>
+
+Fast • Trusted • Premium
+
+</h1>
+
+<h2>
+
+Free Fire MAX Push Service
+
+</h2>
+
+<p>
+
+Professional BR & CS Push
+
+Premium Support
+
+Royal Experience
+
+</p>
+
+<div class="heroButtons">
+
+<a href="#br">
+
+<button>
+
+Battle Royale
+
+</button>
+
+</a>
+
+<a href="#cs">
+
+<button>
+
+Clash Squad
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Pricing -->
+
+<section id="pricing">
+
+<h2>
+
+Pricing
+
+</h2>
+
+<div class="card">
+
+<h3>
+
+Battle Royale
+
+</h3>
+
+<p>
+
+₹5 / Match
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+Clash Squad
+
+</h3>
+
+<p>
+
+₹5 / Match
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+Offers
+
+</h3>
+
+<p>
+
+10 Matches = ₹45
+
+</p>
+
+<p>
+
+20 Matches = ₹80
+
+</p>
+
+</div>
+
+</section>
+
+<!-- BR -->
+
+<section id="br">
+
+<h2>
+
+Battle Royale Push
+
+</h2>
+
+<ul>
+
+<li>
+
+Only Top 10 matches are counted.
+
+</li>
+
+<li>
+
+Outside Top 10 will not be counted.
+
+</li>
+
+<li>
+
+₹5 per counted match.
+
+</li>
+
+<li>
+
+Select an available slot before ordering.
+
+</li>
+
+</ul>
+
+<a href="#slots">
+
+<button>
+
+Book BR Push
+
+</button>
+
+</a>
+
+</section>
+
+<!-- CS -->
+
+<section id="cs">
+
+<h2>
+
+Clash Squad Push
+
+</h2>
+
+<ul>
+
+<li>
+
+Only completed matches are counted.
+
+</li>
+
+<li>
+
+₹5 per counted match.
+
+</li>
+
+<li>
+
+Select an available slot before ordering.
+
+</li>
+
+</ul>
+
+<a href="#slots">
+
+<button>
+
+Book CS Push
+
+</button>
+
+</a>
+
+</section>
+<!-- Available Slots -->
+
+<section id="slots">
+
+<h2>🕒 Available Slots</h2>
+
+<div class="slotCard">
+<h3>2:00 PM</h3>
+<p>Available</p>
+<button>Select</button>
+</div>
+
+<div class="slotCard">
+<h3>5:00 PM</h3>
+<p>Available</p>
+<button>Select</button>
+</div>
+
+<div class="slotCard">
+<h3>8:00 PM</h3>
+<p>Full</p>
+<button disabled>Full</button>
+</div>
+
+</section>
+
+<!-- Order Form -->
+
+<section id="order">
+
+<h2>Order Request</h2>
+
+<form id="orderForm">
+
+<input type="text" placeholder="Free Fire UID" required>
+
+<input type="text" placeholder="In Game Name" required>
+
+<select>
+
+<option>Battle Royale</option>
+
+<option>Clash Squad</option>
+
+</select>
+
+<input type="number" placeholder="Number of Matches" required>
+
+<input type="text" placeholder="Order Code (Provided by Owner)">
+
+<button type="submit">
+
+Submit Order
+
+</button>
+
+</form>
+
+</section>
+
+<!-- Payment -->
+
+<section id="payment">
+
+<h2>Payment</h2>
+
+<div class="paymentCard">
+
+<h3>UPI ID</h3>
+
+<p>
+
+9755797842@fam
+
+</p>
+
+<p>
+
+Scan the QR or pay using the UPI ID after the owner confirms your order.
+
+</p>
+
+<button onclick="copyUPI()">
+Copy UPI ID
+</button>
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact Owner</h2>
+
+<p>
+
+Contact the owner to receive an Order Code and confirm an available slot.
+
+</p>
+
+<div class="contactButtons">
+
+<button>WhatsApp</button>
+
+<button>Telegram</button>
+
+<button>Discord</button>
+
+</div>
+
+</section>
+
+<!-- Reviews -->
+
+<section id="reviews">
+
+<h2>Customer Reviews</h2>
+
+<div class="card">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+Fast and trusted service.
+
+</p>
+
+</div>
+
+<div class="card">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+Completed my push quickly.
+
+</p>
+
+</div>
+
+</section>
+<!-- Hidden Admin Panel -->
+<section id="admin" style="display:none;">
+
+<h2>Admin Panel</h2>
+
+<div id="ordersList"></div>
+
+<h3>Website Settings</h3>
+
+<input id="adminUPI" placeholder="UPI ID">
+
+<input id="adminContact" placeholder="Contact">
+
+<textarea id="adminAnnouncement" placeholder="Announcement"></textarea>
+
+<button onclick="saveSettings()">
+Save Settings
+</button>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 NSP Max Speed Push
+
+</p>
+
+</footer>
+
+<script src="firebase.js"></script>
+<script type="module" src="script.js"></script>>
+
+</body>
+</html>
